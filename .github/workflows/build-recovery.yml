@@ -82,7 +82,7 @@ jobs:
   build-recovery-iso:
     needs: preflight
     if: needs.preflight.outputs._build == 'true'
-    runs-on: macos-latest
+    runs-on: macos-15
     timeout-minutes: 15
     permissions:
       contents: write
